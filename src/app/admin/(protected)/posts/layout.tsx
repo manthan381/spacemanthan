@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Admin Posts | Space Manthan",
-  description: "Manage blog posts for Space Manthan.",
+  title: "Admin Posts | Space Manathan",
+  description: "Manage blog posts for Space Manathan.",
   alternates: {
     canonical: "/admin/posts",
   },

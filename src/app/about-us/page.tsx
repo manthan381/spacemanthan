@@ -11,7 +11,7 @@ import { MissionVisionSection } from "../../components/shared/MissionVisionSecti
 export const metadata: Metadata = {
   title: "Interior Design Excellence | 15+ years of experience and 1,000+ completed projects.",
   description:
-    "With 15+ years of expertise and 1000+ projects delivered globally, Space Manthan offers full-service turnkey interior design solutions in Gurugram.",
+    "With 15+ years of expertise and 1000+ projects delivered globally, Space Manathan offers full-service turnkey interior design solutions in Gurugram.",
   keywords:
     "modern office interior design, modern office interior",
   alternates: {

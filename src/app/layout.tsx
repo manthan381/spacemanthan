@@ -24,8 +24,8 @@ export const metadata: Metadata = {
     "Building timeless spaces through innovative design and quality construction.",
   keywords:
     "architecture, construction, interior design, furniture, space planning",
-  authors: [{ name: "Space Manthan" }],
-  publisher: "Space Manthan",
+  authors: [{ name: "Space Manathan" }],
+  publisher: "Space Manathan",
   robots: {
     index: true,
     follow: true,

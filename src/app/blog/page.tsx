@@ -6,9 +6,9 @@ import { getPublishedPosts } from "@/lib/blog/repository";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Insights on Architecture, Design & Construction | Space Manthan Blog",
+  title: "Insights on Architecture, Design & Construction | Space Manathan Blog",
   description:
-    "Read the latest architecture blogs, interior design ideas, and construction insights from Space Manthan. Stay updated with modern design trends and expert tips.",
+    "Read the latest architecture blogs, interior design ideas, and construction insights from Space Manathan. Stay updated with modern design trends and expert tips.",
   keywords:
     "architecture blog India, interior design tips, elevation design ideas, home design trends, architecture insights, interior design blog, modern home design ideas, architecture news India, design inspiration India",
   alternates: {

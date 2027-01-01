@@ -60,7 +60,7 @@ export default function Home() {
             </h1>
             <div className="h-1.5 w-20 bg-black mt-4 rounded-none" />
             <p className="mt-6 md:mt-10 text-gray-600 text-base md:text-lg leading-relaxed lowercase font-medium">
-              at space manthan, our execution model focuses on two core offerings only: build and furniture. this keeps delivery streamlined, quality controlled, and fully aligned with your workspace goals.
+              at space manathan, our execution model focuses on two core offerings only: build and furniture. this keeps delivery streamlined, quality controlled, and fully aligned with your workspace goals.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-3">
@@ -84,7 +84,7 @@ export default function Home() {
           <div className="relative w-full aspect-[4/3] lg:aspect-[16/10] overflow-hidden shadow-2xl lg:scale-105 transition-transform duration-700 mt-10 lg:mt-0">
             <Image
               src="/images/home/1.6.webp"
-              alt="Space Manthan Expertise Overview"
+              alt="Space Manathan Expertise Overview"
               fill
               className="object-cover"
             />

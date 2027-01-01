@@ -31,15 +31,15 @@ export async function generateMetadata({
     };
   }
 
-  const title = `${project.title} | Space Manthan Projects`;
+  const title = `${project.title} | Space Manathan Projects`;
   const description =
     project.description ||
-    `Explore the ${project.title} project by Space Manthan.`;
+    `Explore the ${project.title} project by Space Manathan.`;
 
   return {
     title,
     description,
-    keywords: "architecture project, interior design, construction, Space Manthan",
+    keywords: "architecture project, interior design, construction, Space Manathan",
     alternates: {
       canonical: `/projects/${project.slug}`,
     },

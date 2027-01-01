@@ -66,7 +66,7 @@ export default function AdminLoginPage() {
         <div className="backdrop-blur-xl bg-white/10 border border-white/15 rounded-none shadow-2xl p-8 md:p-10">
           <div className="text-center mb-8">
             <h1 className="text-3xl font-bold text-white mb-2 tracking-tight">
-              Space Manthan Admin
+              Space Manathan Admin
             </h1>
             <p className="text-slate-200 text-sm">
               Secure access for content management
@@ -180,7 +180,7 @@ export default function AdminLoginPage() {
 
           <div className="mt-10 text-center">
             <p className="text-[10px] text-slate-400 uppercase tracking-[0.2em]">
-              Property of Space Manthan (c) {new Date().getFullYear()}
+              Property of Space Manathan (c) {new Date().getFullYear()}
             </p>
           </div>
         </div>

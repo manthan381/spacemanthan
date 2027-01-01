@@ -39,7 +39,7 @@ export default function FeatureSection() {
           viewport={{ once: true }}
           className="text-3xl sm:text-4xl text-gray-950 mb-4"
         >
-          Why Choose <span className="font-bold">Space Manthan</span>
+          Why Choose <span className="font-bold">Space Manathan</span>
         </motion.h2>
 
         <motion.p
@@ -49,7 +49,7 @@ export default function FeatureSection() {
           viewport={{ once: true }}
           className="text-gray-900 text-lg max-w-6xl mx-auto mb-10"
         >
-          Space Manthan specializes in delivering comprehensive, integrated
+          Space Manathan specializes in delivering comprehensive, integrated
           solutions for exceptional space creation—ranging from Architecture and
           Interior Design to Construction and Modular Custom Furniture—all
           consolidated under a single entity. As an ISO 9001:2015 certified
@@ -60,7 +60,7 @@ export default function FeatureSection() {
           history of on-time execution of prestigious projects, we transform
           your vision into reality with minimal complexity and maximum
           operational efficiency. By consolidating vendor management, we provide
-          a cost-effective and streamlined experience, positioning Space Manthan
+          a cost-effective and streamlined experience, positioning Space Manathan
           as your reliable partner for end-to-end space solutions.
         </motion.p>
 

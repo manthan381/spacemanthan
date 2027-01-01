@@ -286,7 +286,7 @@ export default function AdminPostManager() {
               S
             </div>
             <span className="font-bold text-slate-900 tracking-tight text-lg">
-              Space Manthan Admin
+              Space Manathan Admin
             </span>
           </div>
 

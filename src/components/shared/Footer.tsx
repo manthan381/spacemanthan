@@ -24,10 +24,10 @@ export default function Footer() {
           {/* Logo + About */}
           <div>
             <h2 className="text-xl sm:text-2xl font-bold text-white mb-4">
-              Space Manthan
+              Space Manathan
             </h2>
             <p className="text-sm sm:text-base text-gray-400">
-              Space Manthan is a platform that is transforming the experience of
+              Space Manathan is a platform that is transforming the experience of
               creating, maintaining, and managing spaces with technology,
               organizing the industry, creating standards and processes, and
               driving transparency.
@@ -134,7 +134,7 @@ export default function Footer() {
                   />
                 </div>
                 <div>
-                  <p>Space Manthan,</p>
+                  <p>Space Manathan,</p>
                   <p className="mt-1">
                     J-2/5, DLF City Phase - 2, Sector - 25, Gurugram, Haryana -
                     122008
@@ -184,16 +184,16 @@ export default function Footer() {
         {/* Bottom Bar */}
         <div className="mt-4 border-t border-[#444] py-6 text-center text-gray-400">
           <p className="text-[11px] sm:text-xs" suppressHydrationWarning>
-            &copy; {new Date().getFullYear()} Space Manthan. All rights
+            &copy; {new Date().getFullYear()} Space Manathan. All rights
             reserved.
             <br />
-            Content Owned, updated and maintained by Space Manthan.
+            Content Owned, updated and maintained by Space Manathan.
             <br />
             The information or content displayed on this website is the
-            intellectual property of the spacemanthan.com.
+            intellectual property of the spacemanathan.com.
             <br />
             All the trademarks, copyrights, industrial designs, and patents are
-            the intellectual property of Space Manthan.
+            the intellectual property of Space Manathan.
           </p>
         </div>
       </footer>

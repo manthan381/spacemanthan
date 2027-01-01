@@ -60,13 +60,13 @@ export default function Header() {
         <Link href="/" className="flex items-center gap-2">
           <Image
             src="/logo.png" // Replace with your actual logo file path
-            alt="Space Manthan"
+            alt="Space Manathan"
             width={30}
             height={30}
             className="object-contain"
           />
           <span className="text-xl font-bold text-[#012169]">
-            SPACE MANTHAN
+            SPACE MANATHAN
           </span>
         </Link>
 

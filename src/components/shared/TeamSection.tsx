@@ -18,7 +18,7 @@ const team = [
     image: "/images/team/Kajal.jpg",
     qual: "M. Comm",
     descr:
-      "Kajal Singh, a Mass Communication expert, rises to prominence as Director of Space Manthan. Her inspiring journey from academia to leading a thriving design firm showcases the fusion of education, creativity, and entrepreneurship, driving excellence and innovation.",
+      "Kajal Singh, a Mass Communication expert, rises to prominence as Director of Space Manathan. Her inspiring journey from academia to leading a thriving design firm showcases the fusion of education, creativity, and entrepreneurship, driving excellence and innovation.",
   },
 ];
 

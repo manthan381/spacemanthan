@@ -11,7 +11,7 @@ const defaultBlogs = [
     excerpt:
       "Explore how open-plan concepts and minimalist architecture shape the way we live.",
     cover_image: "/images/blogs/blog-1.webp",
-    author: "Space Manthan Team",
+    author: "Space Manathan Team",
     published_at: "2025-06-15T00:00:00.000Z",
     slug: "sustainable-architecture-trends-2025",
   },
@@ -20,7 +20,7 @@ const defaultBlogs = [
     excerpt:
       "Discover emerging trends in office and retail space design that blend function and beauty.",
     cover_image: "/images/blogs/blog-2.jpg",
-    author: "Space Manthan Team",
+    author: "Space Manathan Team",
     published_at: "2025-06-10T00:00:00.000Z",
     slug: "smart-homes-are-changing-urban-living",
   },
@@ -29,7 +29,7 @@ const defaultBlogs = [
     excerpt:
       "Learn about eco-friendly building materials that reduce impact while maximizing durability.",
     cover_image: "/images/blogs/blog-3.jpg",
-    author: "Space Manthan Team",
+    author: "Space Manathan Team",
     published_at: "2025-06-05T00:00:00.000Z",
     slug: "new-trend-in-office-spaces",
   },

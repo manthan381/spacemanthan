@@ -26,7 +26,7 @@ export async function generateMetadata({
   const description =
     post.seo_description?.trim() ||
     post.excerpt ||
-    `Read ${post.title} on Space Manthan blog.`;
+    `Read ${post.title} on Space Manathan blog.`;
   const keywords = post.seo_keywords
     ? post.seo_keywords
         .split(",")
@@ -36,7 +36,7 @@ export async function generateMetadata({
         "architecture blog",
         "interior design",
         "construction",
-        "space manthan",
+        "space manathan",
       ];
 
   return {

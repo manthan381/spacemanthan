@@ -1,5 +1,5 @@
-export const SITE_NAME = "Spacemanthan";
-const DEFAULT_SITE_URL = "https://spacemanthan.com"; // Adjust domain as needed
+export const SITE_NAME = "Spacemanathan";
+const DEFAULT_SITE_URL = "https://spacemanathan.com"; // Adjust domain as needed
 
 function stripTrailingSlash(url: string) {
   return url.endsWith("/") ? url.slice(0, -1) : url;

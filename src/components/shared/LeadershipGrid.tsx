@@ -12,7 +12,7 @@ const leadershipData = [
     name: "Kajal Singh",
     title: "Director",
     education: "M. Comm",
-    bio: "Kajal Singh, a Mass Communication expert, rises to prominence as Director of Space Manthan. Her inspiring journey from academia to leading a thriving design firm showcases the fusion of education, creativity, and entrepreneurship, driving excellence and innovation.",
+    bio: "Kajal Singh, a Mass Communication expert, rises to prominence as Director of Space Manathan. Her inspiring journey from academia to leading a thriving design firm showcases the fusion of education, creativity, and entrepreneurship, driving excellence and innovation.",
   },
 ];
 

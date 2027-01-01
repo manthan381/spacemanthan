@@ -42,7 +42,7 @@ export default function AboutSection() {
               transition={{ duration: 0.6, delay: 0.5 }}
               className="max-w-md text-black font-light text-base lowercase leading-relaxed"
             >
-              space manthan's leading full-service architecture & design firm —
+              space manathan's leading full-service architecture & design firm —
               blending global perspective with local craftsmanship to create
               spaces that are functional, future-ready, and enduring.
             </motion.p>
@@ -56,7 +56,7 @@ export default function AboutSection() {
           >
             <Image
               src="/images/home/1.5.webp"
-              alt="Space Manthan — architectural design"
+              alt="Space Manathan — architectural design"
               fill
               className="object-cover"
             />
@@ -75,10 +75,10 @@ export default function AboutSection() {
           >
             <div>
               <h2 className="text-2xl md:text-3xl font-bold text-black lowercase tracking-tight mb-6">
-                about space manthan
+                about space manathan
               </h2>
               <p className="text-gray-500 font-light text-base leading-relaxed mb-4">
-                founded in 2009 by visionary entrepreneur <strong className="text-gray-800 font-semibold">prince aryan</strong>, space manthan is one of india's leading full-service architectural and design firms. with over <strong className="text-gray-800 font-semibold">15 years of expertise</strong> and <strong className="text-gray-800 font-semibold">1000+ completed projects</strong>, we specialize in creating innovative, sustainable, and timeless spaces.
+                founded in 2009 by visionary entrepreneur <strong className="text-gray-800 font-semibold">prince aryan</strong>, space manathan is one of india's leading full-service architectural and design firms. with over <strong className="text-gray-800 font-semibold">15 years of expertise</strong> and <strong className="text-gray-800 font-semibold">1000+ completed projects</strong>, we specialize in creating innovative, sustainable, and timeless spaces.
               </p>
               <p className="text-gray-500 font-light text-base leading-relaxed">
                 our multidisciplinary approach spans residential, commercial, institutional, hospitality, and interiors — offering complete solutions from concept development to turnkey execution.

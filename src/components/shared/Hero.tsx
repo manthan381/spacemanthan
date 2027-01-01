@@ -16,7 +16,7 @@ export default function Hero() {
       >
         <Image
           src="/images/home/egurukul.webp"
-          alt="Space Manthan - Premium Office Design"
+          alt="Space Manathan - Premium Office Design"
           fill
           priority
           className="object-cover"

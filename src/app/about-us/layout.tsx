@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About Space Manthan | Our Story, Team & Process",
+  title: "About Space Manathan | Our Story, Team & Process",
   description:
-    "Learn about Space Manthan, our team, process, and the values behind our architecture and interior design work.",
+    "Learn about Space Manathan, our team, process, and the values behind our architecture and interior design work.",
   keywords:
-    "about space manthan, architecture firm, interior design team, design process",
+    "about space manathan, architecture firm, interior design team, design process",
   alternates: {
     canonical: "/about-us",
   },

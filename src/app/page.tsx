@@ -15,7 +15,7 @@ import { getLatestPosts } from "@/lib/blog/repository";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "No.1 Luxury office interior design company in gurugram | space manthan",
+  title: "No.1 Luxury office interior design company in gurugram | space manathan",
   description:
     "Looking for office interior design? Get smart customized, innovative workspace solutions that boost productivity and reflect your company's identity.",
   keywords:

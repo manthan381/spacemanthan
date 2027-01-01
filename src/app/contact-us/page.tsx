@@ -84,7 +84,7 @@ export default function ContactPage() {
                   <h3 className="text-xl sm:text-2xl font-bold leading-tight lowercase">our office address</h3>
                 </div>
                 <p className="text-gray-600 text-base sm:text-lg leading-relaxed lowercase">
-                  spacemanthan,<br />
+                  spacemanathan,<br />
                   j-2/5, dlf city phase - 2, sector - 25,<br />
                   gurugram, haryana - 122008
                 </p>

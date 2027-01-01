@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Office Design & build Projects | Space Manthan",
+  title: "Office Design & build Projects | Space Manathan",
   description:
     "A look into the spaces we've built. Discover our design philosophy through our work with Urban company, Go Work, and more across the Delhi-NCR region.",
   keywords:
